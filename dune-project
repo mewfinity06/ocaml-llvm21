@@ -19,7 +19,14 @@
  (name llvm21)
  (synopsis "A short synopsis")
  (description "A longer description")
- (depends ocaml)
+ (depends
+  (ocaml
+   (>= 4.14))
+  ctypes
+  ctypes-foreign
+  base
+  stdio
+  ppx_expect)
  (tags
   ("add topics" "to describe" your project)))
 

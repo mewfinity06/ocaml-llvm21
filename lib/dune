@@ -1,3 +1,4 @@
 (library
  (public_name llvm21)
- (name llvm21))
+ (name llvm21)
+ (libraries ctypes ctypes.foreign))

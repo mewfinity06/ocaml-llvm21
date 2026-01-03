@@ -1,2 +1,6 @@
-(test
- (name test_llvm21))
+(library
+ (name llvm21_expect_tests)
+ (libraries llvm21 base stdio)
+ (inline_tests)
+ (preprocess
+  (pps ppx_expect)))
